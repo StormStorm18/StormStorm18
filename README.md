@@ -1,16 +1,16 @@
-## Hi there 👋
+# Good morning, I'm StormStorm18 💻
 
-<!--
-**StormStorm18/StormStorm18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics programmer. Code is poetry.
 
-Here are some ideas to get you started:
+> Sup. Computer science student, Scala enjoyer. Building things with TypeScript. 🐛
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a graphics programmer. There is always a bug. Based in Quebec City, QC.
+
+**Which languages do you speak?**
+Native Ukrainian, conversational Bulgarian.
+
+**What do you work with?**
+`C#` · `Bash` · `JavaScript & Node.js` · `Python & Flask` · `Kotlin & Android` · `C` · `JavaScript & React`.
+
+_That's all for now — have a great day._
